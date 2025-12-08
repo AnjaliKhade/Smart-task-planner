@@ -9,7 +9,7 @@ st.write("Turn any goal into actionable tasks with AI planning.")
 
 # Input
 goal = st.text_area("Enter your goal:", height=100)
-
+#fgggfgf
 # PDF Upload
 uploaded_pdf = st.file_uploader("Or upload a PDF with your goal/plan:", type=["pdf"])
 pdf_text = ""
