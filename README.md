@@ -80,6 +80,14 @@ Below are some example outputs from the Smart Task Planner:
 ![Task Plan Table Example 2](images/output2.png)
 ![Task Plan Table Example 2](images/output3.png)
 
+## Demo Video
+
+Watch a demo of Smart Task Planner in action:
+
+[![Demo Video](images/demo-video-thumbnail.png)](DemoVideo/Smart-Task-Planner.mp4)
+
+Or download/view directly: [DemoVideo/Smart-Task-Planner.mp4](DemoVideo/Smart-Task-Planner.mp4)
+
 ## Tech Stack
 - Python, FastAPI, Streamlit
 - Google Generative AI (Gemini)
