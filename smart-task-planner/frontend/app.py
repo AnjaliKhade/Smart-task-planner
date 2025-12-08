@@ -21,7 +21,6 @@ if st.button("Generate Plan"):
                     "http://127.0.0.1:8000/generate-plan",
                     json={"goal": goal}
                 )
-
                 if response.status_code == 200:
                     result = response.json()
                     st.success("Plan generated successfully!")
@@ -44,7 +43,10 @@ if st.button("Generate Plan"):
                             st.error("The model returned invalid JSON.")
                             tasks = None
                     if tasks:
-                        st.subheader("📋 Your Task Plan")
+                        st.markdown("""
+                            <h2 style='text-align: center; color: #4F8BF9;'>📋 Your Task Plan</h2>
+                            <p style='text-align: center; color: #555;'>Below is your AI-generated actionable plan. Each task includes its duration and dependencies.</p>
+                        """, unsafe_allow_html=True)
                         if isinstance(tasks, list) and all(isinstance(t, dict) for t in tasks):
                             df = pd.DataFrame(tasks)
                             df = df.rename(columns={
@@ -54,12 +56,10 @@ if st.button("Generate Plan"):
                                 "estimated_duration_in_days": "Duration (days)",
                                 "dependencies": "Dependencies"
                             })
-                            
                             if "Duration (days)" in df.columns:
                                 df["Duration (days)"] = df["Duration (days)"].apply(lambda x: int(x) if isinstance(x, (int, float)) else x)
                             if "Dependencies" in df.columns:
                                 df["Dependencies"] = df["Dependencies"].apply(lambda x: ", ".join(x) if isinstance(x, list) else str(x))
-                            
                             st.table(df)
                         else:
                             st.write("Could not parse tasks into a table.")
