@@ -84,9 +84,9 @@ Below are some example outputs from the Smart Task Planner:
 
 Watch a demo of Smart Task Planner in action:
 
-[![Demo Video](images/demo-video-thumbnail.png)](DemoVideo/Smart-Task-Planner.mp4)
+[![Demo Video](images/demo-video-thumbnail.png)](DemoVideo/Smart-Task-Planner.mov)
 
-Or download/view directly: [DemoVideo/Smart-Task-Planner.mp4](DemoVideo/Smart-Task-Planner.mp4)
+Or download/view directly: [DemoVideo/Smart-Task-Planner.mov](DemoVideo/Smart-Task-Planner.mov)
 
 ## Tech Stack
 - Python, FastAPI, Streamlit
